@@ -1,0 +1,30 @@
+#  Python
+__pycache__/
+*.py[cod]
+*$py.class
+Thumbs.db
+venv/
+env/
+.venv/
+.Python
+.env
+.streamlit/secrets.toml
+
+#  Data
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+# Embedding 
+*.npy
+*.npz
+# FAISS 
+*.faiss
+# Pickle 
+*.pkl
+*.pickle
+# 6. IDE 
+.vscode/
+.idea/
+*.swp
